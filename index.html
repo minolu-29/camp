@@ -1306,7 +1306,7 @@ function ill(key, cls, alt){ return '<div class="media illus '+(cls||'')+'" titl
 
 const YT = {batoning:"wuSrsqtYfLs", featherStick:"iQ0cHN6Wm14", logCabin:"Uho0eE326-w", teepee:"aX5Rl5NQkgE", starFire:"ujPKSIk4x68", leanTo:"JM6Fjuz4x7U",
   solidStarter:"IyxVzs-GScs", gelStarter:"N0gH5wWcA9o", juteTwine:"vKXFuBl4Zo0", ferroRod:"PE-6SjyXQIY",
-  containerStack:"BWVk6RKfzbI", cookerStack:"P6yj1vNWlvU", hexaTarp:"eI25tDhgJE8",
+  containerStack:"BWVk6RKfzbI", cookerStack:"P6yj1vNWlvU", hexaTarp:"eI25tDhgJE8", kidsChair:"HTk2C1E6s0Y", kidsTable:"NKS_oq2HaVo",
   yakisoba:"y5ziUzHqJDI", salmonFoil:"sP3oPccml64", sabaCan:"bVkMR4WNBxc", pepperRice:"t1m0VedcQc0", tandoori:"MWobk3OZPpA", camembert:"CVqAUD1IqCY",
   butterAjillo:"LxsdTbBr1Rs", peperoncino:"g-r-aCSLYeo", nikumaki:"Q5uAlgZIW0o", curry:"hCfDfFcrGcc", cornSoba:"6D9enuG0olk", baconSkewer:"WHArGWntLKs",
   riceBurger:"zWz0hZTjdG4", curryPan:"J96csFVBw-U", sabaSushi:"qedmk1_JMxA"};
@@ -1489,7 +1489,7 @@ const orderData = {
     q:"グループキャンプ 設営 手順 複数人"
   },
   family:{
-    setup:["子供が過ごすエリアの安全確認(危険物・段差チェック)","ツールームテントを設営する(荷物置き場+就寝スペース)","スクリーンタープなど虫除け対策を設営する","キッズ用チェア・テーブルを準備する","クーラーボックス・食材を配置する","焚き火やバーナーは子供から離れた位置に設置する","就寝前の防寒/防暑グッズをセットする"],
+    setup:["子供が過ごすエリアの安全確認(危険物・段差チェック)","ツールームテントを設営する(荷物置き場+就寝スペース)","スクリーンタープなど虫除け対策を設営する","キッズ用キャンプチェアとテーブルを準備する","クーラーボックス・食材を配置する","焚き火やバーナーは子供から離れた位置に設置する","就寝前の防寒/防暑グッズをセットする"],
     teardown:["火気類の完全消火を最優先で確認する","子供の持ち物・おもちゃを先に回収する","調理器具・クーラーボックスの中身を処理する","スクリーンタープ・チェアを畳む","ツールームテントを最後に撤収する","忘れ物・ゴミを子供と一緒に最終チェックする"],
     q:"ファミリーキャンプ 設営 手順 子供"
   }
@@ -1537,7 +1537,8 @@ const gears = [
   {name:"大型ローテーブル+ベンチ", emoji:"🪑", price:"目安 ¥8,000〜¥25,000", meta:"設営時間:約10分 / 4〜8人での卓を囲む用途", q:"アウトドア 大型テーブル 組み立て方", styles:["group"], season:"all"},
   {name:"ツールームテント(大型)", emoji:"🏠", price:"目安 ¥30,000〜¥90,000", meta:"設営時間:約20〜35分 / リビング+寝室で大人数対応", q:"ツールームテント 設営方法 複数人", styles:["group","family"], season:"all"},
   // ファミキャン向け
-  {name:"キッズ用チェア&テーブル", emoji:"🧒", price:"目安 ¥3,000〜¥10,000", meta:"低めの座面高で子供の転倒リスクを軽減", q:"キッズ チェア 組み立て方", styles:["family"], season:"all"},
+  {name:"キッズ用キャンプチェア", emoji:"🪑", price:"目安 ¥2,000〜¥6,000", meta:"座面が低く軽いローチェアなら子供が自分で座れて転倒しにくい。肘掛け付き・収束型で設営も一瞬", q:"キャンプ ローチェア 子供", yt:"kidsChair", styles:["family"], season:"all"},
+  {name:"キッズ用キャンプテーブル", emoji:"🧒", price:"目安 ¥3,000〜¥8,000", meta:"高さ30〜40cmのローテーブルなら子供の手が届きやすく、食事やお絵描きに◎。角の丸いものを選ぶと安心", q:"キャンプ ローテーブル 組み立て", yt:"kidsTable", styles:["family"], season:"all"},
   {name:"ファミリー用大型クーラーボックス", emoji:"🧊", price:"目安 ¥8,000〜¥25,000", meta:"保冷力重視 / 2泊以上の食材ストックに対応", q:"大型クーラーボックス 使い方 保冷", styles:["family"], season:"all"},
   // 共通・オールシーズン基本装備
   {name:"インフレーターマット", emoji:"🛏", price:"目安 ¥6,000〜¥25,000", meta:"バルブ操作だけで自動膨張 / R値で断熱力を確認", q:"インフレーターマット 使い方", styles:["solo","group","family"], season:"all"},
@@ -1569,7 +1570,7 @@ let currentGStyle = 'all', currentGSeason = 'all';
 const gearImg = {
   "ソロテント(1人用)":"1571863533956-01c88e79957e","ソロクッカーセット":"1546890948-82b45c9712c2","コンパクトヘキサタープ":"yt:hexaTarp","ミニ焚き火台":"1598833775803-99eea89ad6a1",
   "シングルバーナー":"1522041350204-22285237eeca","大型ヘキサ/レクタタープ":"1776493928919-b8e9ae8de5d0","ツーバーナー":"1527195575508-5b138d14a35b","大型ローテーブル+ベンチ":"1714761127637-cc51b5cbf7b6",
-  "ツールームテント(大型)":"1631551221140-97f450f8f25d","キッズ用チェア&テーブル":"1674230316788-d9c8b92f0d63","ファミリー用大型クーラーボックス":"1647891935769-c8e1e0cfcf72",
+  "ツールームテント(大型)":"1631551221140-97f450f8f25d","キッズ用キャンプチェア":"yt:kidsChair","キッズ用キャンプテーブル":"yt:kidsTable","ファミリー用大型クーラーボックス":"1647891935769-c8e1e0cfcf72",
   "インフレーターマット":"1698731048404-1c12d7189e48","LEDランタン":"1504744373149-59d6d64c86f3","ペグ&ハンマーセット":"img/peg-hammer.jpg","折りたたみ焚き火台":"1507498016354-887e17c7d231",
   "コット(簡易ベッド)":"1653905875826-4db92ae89a08","アウトドア扇風機/サーキュレーター":"1564510182791-29645da7fac4","スクリーンタープ(メッシュ)":"1586806974602-38abd4296951",
   "蚊帳インナー":"1747056032562-1c73b853a79d","UVカット遮光タープ":"1679633269608-91e7ef09dc4f","ソフトクーラーバッグ(ソロ用)":"1685395802119-674108d9c7b8",
@@ -1594,7 +1595,7 @@ function renderGears(){
           <span class="season-tag ${g.season}">${seasonLabel[g.season]}</span>
           ${g.styles.map(s=>`<span class="site-tag">${styleLabel[s]}</span>`).join('')}
         </div>
-        <a class="video-link" target="_blank" href="https://www.youtube.com/results?search_query=${encodeURIComponent(g.q)}">設営動画を見る →</a>
+        <a class="video-link" target="_blank" href="${g.yt ? ytHref(g.yt) : 'https://www.youtube.com/results?search_query='+encodeURIComponent(g.q)}">設営動画を見る →</a>
         ${offBtn('gear:'+g.name, g.name)}
       </div>
     </div>
@@ -1953,7 +1954,7 @@ const compareData = {
     caption:"安全性・快適性・収納力のバランス重視",
     rows:[
       ["ツールームテント","high","リビング+寝室を分けられる"],
-      ["キッズ用チェア/テーブル","high","高さが合う専用品が安全"],
+      ["キッズ用キャンプチェア・テーブル","high","座面・天板の低いキャンプ用が安全"],
       ["大容量クーラーボックス","high","食材・飲料の管理がしやすい"],
       ["ソロ用ミニマルギア","low","荷物が増えるので優先度低め"],
     ]
