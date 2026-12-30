@@ -1,5 +1,5 @@
 /* CAMP LAB service worker: アプリ本体と写真をキャッシュしてオフラインでも開けるようにする */
-const VERSION = 'camplab-v2026-12-29d';
+const VERSION = 'camplab-v2026-12-30';
 const CORE = ['./', './index.html', './manifest.json', './privacy.html', './img/peg-hammer.jpg'];
 const RUNTIME = 'camplab-runtime';
 const MAX_RUNTIME = 300;
